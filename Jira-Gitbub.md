@@ -9,7 +9,15 @@ Para integrar seu código fonte ao card no Jira siga os passos abaixo.
 2. Quando realizar um commit insira a chave do card no Jira na mensagem do commit o Jira fornece a chave no Jira e o comendo que vincula o commit ao card.
 <img width="270" alt="image" src="https://user-images.githubusercontent.com/82471361/204173869-3f33eb2a-248b-4209-9ea2-c60b7d1d46b0.png">
 
-3. Para integrar Pull Request do Github no card do Jira é necessário umas das 3 opções abaixo.
+3. Para integrar Pull Request do Github no card do Jira insira a chave do card no Jira no nome do Pull Request.
+
+4. Builds e Deploys serão integrados automaticamento caso as integrações anteriores tenham sido realiadas.
+
+5. Para consultar as integrações realizadas clique em um dos itens integrados
+<img width="246" alt="image" src="https://user-images.githubusercontent.com/82471361/204176420-46c354bf-cfba-4852-a886-9409b2ffd5b5.png">
+
+
+
 
 
  
