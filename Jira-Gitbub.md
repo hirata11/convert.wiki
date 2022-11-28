@@ -15,6 +15,8 @@ Para integrar seu código fonte ao card no Jira siga os passos abaixo.
 
 5. Para consultar as integrações realizadas clique em um dos itens integrados
 <img width="246" alt="image" src="https://user-images.githubusercontent.com/82471361/204176420-46c354bf-cfba-4852-a886-9409b2ffd5b5.png">
+<img width="572" alt="image" src="https://user-images.githubusercontent.com/82471361/204176515-eb3a53c6-eb4e-4df3-b51c-0b02c67debb1.png">
+
 
 
 
